@@ -123,6 +123,7 @@ This repository tracks notable **platforms** and **open-source projects** buildi
 
 - **[Bunkhouse](https://github.com/braedonsaunders/bunkhouse)** [![GitHub stars](https://img.shields.io/github/stars/braedonsaunders/bunkhouse?style=social&color=white)](https://github.com/braedonsaunders/bunkhouse/stargazers)\
   Open-source AI employees for main-street business: multitenant company inbox, org chart, and governed procedures for multi-agent teams.
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) multiplayer AI team chat & local daemon harness connecting Claude Code, Codex, OpenCode, and Pi agents into shared channels ([alook.ai/agents](https://alook.ai/agents)).
 
 ### 🌟 Additional Strong Open-Source Options
 
